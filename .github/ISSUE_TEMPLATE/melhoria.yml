@@ -1,0 +1,14 @@
+name: Melhoria
+description: Ideia ou nova funcionalidade
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que você quer
+    validations:
+      required: true
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Critério de pronto

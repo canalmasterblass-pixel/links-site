@@ -1,0 +1,6 @@
+# titulo|descricao
+M1 - Ambiente e Git|Preparar Linux Mint, Git e autenticação no GitHub
+M2 - Site base|Página responsiva com links de WhatsApp e Telegram
+M3 - Publicação|Repositório no GitHub e site no ar via GitHub Pages
+M4 - Reuso e documentação|Documentação completa e script para criar novos sites
+M5 - Melhorias|Domínio próprio, prévia de compartilhamento e novos botões

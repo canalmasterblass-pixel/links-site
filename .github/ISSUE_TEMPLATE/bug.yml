@@ -1,0 +1,27 @@
+name: Bug / Erro
+description: Algo deu errado (comando, site, publicação)
+labels: ["bug"]
+body:
+  - type: textarea
+    id: sintoma
+    attributes:
+      label: Sintoma
+      description: Cole a mensagem de erro completa. Nunca cole tokens ou senhas.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Comando ou passo que causou
+    validations:
+      required: true
+  - type: textarea
+    id: ambiente
+    attributes:
+      label: Ambiente
+      description: Saída de ./scripts/check-env.sh
+  - type: textarea
+    id: solucao
+    attributes:
+      label: Solução (preencher ao resolver)
+      description: Depois, registrar em docs/04-erros-e-solucoes.md

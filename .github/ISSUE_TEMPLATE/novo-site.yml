@@ -1,0 +1,31 @@
+name: Novo site
+description: Pedido para criar outro site no repositório
+labels: ["new-site"]
+body:
+  - type: input
+    id: slug
+    attributes:
+      label: Slug (pasta em sites/)
+      placeholder: minha-comunidade
+    validations:
+      required: true
+  - type: input
+    id: titulo
+    attributes:
+      label: Título da página
+  - type: textarea
+    id: links
+    attributes:
+      label: Redes e links
+      description: Ex.: WhatsApp (grupo), Telegram (canal)
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: Criado com ./scripts/new-site.sh
+        - label: SEU_ removido dos links
+        - label: Testado no celular
+        - label: Publicado e endereço conferido

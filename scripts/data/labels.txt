@@ -1,0 +1,15 @@
+# nome|cor|descricao
+bug|d73a4a|Algo não funciona como esperado
+enhancement|a2eeef|Melhoria ou nova funcionalidade
+documentation|0075ca|Documentação
+setup|5319e7|Preparação de ambiente e ferramentas
+new-site|0e8a16|Criação de um novo site no repositório
+area:git|fbca04|Git, remotes, autenticação
+area:html-css|c5def5|Página, layout e responsividade
+area:pages|bfdadc|Publicação no GitHub Pages
+area:scripts|d4c5f9|Scripts de automação
+area:ambiente|f9d0c4|Sistema operacional e softwares
+prioridade:alta|b60205|Fazer primeiro
+prioridade:media|e99695|Importante, sem urgência
+prioridade:baixa|c2e0c6|Quando houver tempo
+resolvido|0e8a16|Problema com solução documentada em docs/04

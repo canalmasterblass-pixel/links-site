@@ -1,0 +1,9 @@
+# Nunca versionar segredos
+.env
+*.token
+*token*.txt
+# Lixo de editor/sistema
+*~
+*.swp
+.DS_Store
+Thumbs.db
