@@ -4,8 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Canais de Atendimento</title>
-<meta name="description" content="Escolha onde você quer participar: WhatsApp ou Telegram.">
-<meta name="theme-color" content="#0b1020">
+<meta name="description" content="Escolha onde você quer conversar com a gente: WhatsApp ou Telegram.">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#eef2ff" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Canais de Atendimento">
+<meta property="og:description" content="Escolha onde você quer conversar com a gente: WhatsApp ou Telegram.">
+<link rel="dns-prefetch" href="https://wa.me">
+<link rel="dns-prefetch" href="https://t.me">
 <style>
   :root {
     --bg1: #0b1020; --bg2: #1a1040;
@@ -16,7 +22,7 @@
   @media (prefers-color-scheme: light) {
     :root {
       --bg1: #eef2ff; --bg2: #f6e9ff;
-      --card: rgba(255,255,255,.75); --border: rgba(20,20,60,.12);
+      --card: rgba(255,255,255,.82); --border: rgba(20,20,60,.12);
       --text: #14163a; --muted: #555a80;
     }
   }
@@ -38,18 +44,19 @@
     border: 1px solid var(--border);
     border-radius: 28px;
     padding: clamp(24px, 6vw, 44px);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     box-shadow: 0 20px 60px rgba(0,0,0,.25);
     text-align: center;
-    animation: in .6s ease both;
+    animation: in .45s ease both;
   }
   .logo {
     width: 72px; height: 72px; margin: 0 auto 20px;
     border-radius: 22px;
     background: linear-gradient(135deg, var(--wa), var(--tg));
-    display: grid; place-items: center; font-size: 34px;
+    display: grid; place-items: center;
   }
+  .logo svg { width: 36px; height: 36px; fill: #fff; }
   h1 { font-size: clamp(1.5rem, 5vw, 2rem); line-height: 1.2; }
   p.sub { color: var(--muted); margin: 10px 0 28px; line-height: 1.5; }
   .links { display: grid; gap: 14px; }
@@ -57,44 +64,45 @@
     display: flex; align-items: center; gap: 16px;
     padding: 16px 20px; border-radius: 18px;
     text-decoration: none; color: #fff; font-weight: 600; text-align: left;
-    transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;
+    transition: transform .15s ease, filter .15s ease;
   }
-  a.btn:hover, a.btn:focus-visible { transform: translateY(-3px); filter: brightness(1.08); }
+  a.btn:hover, a.btn:focus-visible { transform: translateY(-2px); filter: brightness(1.06); }
   a.btn:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
   a.btn:active { transform: translateY(0); }
-  a.wa { background: linear-gradient(135deg, #1faa59, var(--wa)); box-shadow: 0 8px 24px rgba(37,211,102,.35); }
-  a.tg { background: linear-gradient(135deg, #1c8fd1, var(--tg)); box-shadow: 0 8px 24px rgba(42,171,238,.35); }
+  a.wa { background: linear-gradient(135deg, #1faa59, var(--wa)); box-shadow: 0 8px 24px rgba(37,211,102,.32); }
+  a.tg { background: linear-gradient(135deg, #1c8fd1, var(--tg)); box-shadow: 0 8px 24px rgba(42,171,238,.32); }
   a.btn svg { width: 34px; height: 34px; flex: none; fill: #fff; }
   a.btn span { display: block; font-size: 1.1rem; }
-  a.btn small { display: block; font-weight: 400; opacity: .9; font-size: .85rem; margin-top: 2px; }
+  a.btn small { display: block; font-weight: 400; opacity: .92; font-size: .85rem; margin-top: 2px; }
   a.btn .arrow { margin-left: auto; font-size: 1.4rem; opacity: .85; }
   footer { margin-top: 26px; font-size: .8rem; color: var(--muted); }
-  @keyframes in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  @keyframes in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
 <main>
-  <div class="logo" aria-hidden="true">💬</div>
+  <div class="logo" aria-hidden="true">
+    <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
+  </div>
   <h1>Canais de atendimento</h1>
   <p class="sub">Escolha a rede que você prefere e venha conversar com a gente.</p>
 
-  <nav class="links" aria-label="Links da comunidade">
-    <!-- TROQUE os href pelos seus links reais -->
-    <a class="btn wa" href="https://api.whatsapp.com/send/?phone=5595981246200&text=Ol%C3%A1%2C++ainda+est%C3%A1+dispon%C3%ADvel%3F&type=phone_number&app_absent=0&fbclid=PAT01DUAV5BUZleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp4WH0ROkuU-_u0EDtHmoUSOvdFBsjjQIh-e83WDZHJwuiwPGwz1U7gNYJVfC_aem_GBLQcbWSdTCViM8vxDc6ng" target="_blank" rel="noopener noreferrer">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm-3.5 5.5c-.4 0-.9.3-1.1.9-.3 1.1.3 2.7 1.8 4.200s3.1 2.1 4.2 1.800c.6-.2.9-.7.9-1.100l-.1-.4-1.8-.9-.8.9c-.9-.4-1.7-1.2-2.1-2.100l.9-.8-.9-1.800z"/></svg>
+  <nav class="links" aria-label="Canais de atendimento">
+    <a class="btn wa" href="https://wa.me/5595981246200?text=Ol%C3%A1%2C%20ainda%20est%C3%A1%20dispon%C3%ADvel%3F" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm-3.5 5.5c-.4 0-.9.3-1.1.9-.3 1.1.3 2.7 1.8 4.2s3.1 2.1 4.2 1.8c.6-.2.9-.7.9-1.1l-.1-.4-1.8-.9-.8.9c-.9-.4-1.7-1.2-2.1-2.1l.9-.8-.9-1.8z"/></svg>
       <div><span>WhatsApp</span><small>Falar com atendente</small></div>
       <b class="arrow" aria-hidden="true">→</b>
     </a>
 
     <a class="btn tg" href="https://t.me/fonesbv_atendimento_bot" target="_blank" rel="noopener noreferrer">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.9 2.600a1.5 1.5 0 0 0-2-1.400L1 9.300c-1.2.5-1.2 1.2-.2 1.500l5.3 1.7 2 6.200c.2.7.1.9.9.9.6 0 .9-.3 1.2-.6l2.6-2.5 5.4 4c1 .5 1.7.2 2-.9L23.9 2.600zM9.6 14.300l-.5 4.1-1.5-4.8 11.6-7.200c.5-.3 1-.1.6.3l-10.2 7.600z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.9 2.6a1.5 1.5 0 0 0-2-1.4L1 9.3c-1.2.5-1.2 1.2-.2 1.5l5.3 1.7 2 6.2c.2.7.1.9.9.9.6 0 .9-.3 1.2-.6l2.6-2.5 5.4 4c1 .5 1.7.2 2-.9L23.9 2.6zM9.6 14.3l-.5 4.1-1.5-4.8 11.6-7.2c.5-.3 1-.1.6.3l-10.2 7.6z"/></svg>
       <div><span>Telegram</span><small>Falar com atendente</small></div>
       <b class="arrow" aria-hidden="true">→</b>
     </a>
   </nav>
 
-  <footer>© <span id="y"></span> • Todos os direitos reservados</footer>
+  <footer>© <span id="y">2026</span> • Todos os direitos reservados</footer>
 </main>
 <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 </body>
