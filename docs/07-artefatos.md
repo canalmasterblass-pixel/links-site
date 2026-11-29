@@ -12,6 +12,8 @@
 | `docs/04-erros-e-solucoes.md` | Documentação | Erros E01 a E04 e prevenção |
 | `docs/05-novo-site.md` | Documentação | Como criar outro site |
 | `docs/06-issues-labels-milestones.md` | Documentação | Gestão com `gh` |
+| `docs/08-comparacao-versoes.md` | Documentação | Comparação entre as versões da página e changelog |
+| `docs/09-branches.md` | Documentação | Fluxo para testar mudanças em branch |
 | `scripts/check-env.sh` | Script | Confere softwares e login |
 | `scripts/new-site.sh` | Script | Cria um site a partir do modelo |
 | `scripts/setup-labels.sh` | Script | Cria labels |

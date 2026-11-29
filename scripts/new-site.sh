@@ -26,7 +26,7 @@ cp -r templates/links-page "$dest"
 
 if [[ -n "$title" ]]; then
   esc="$(printf '%s' "$title" | sed 's/[&|\\]/\\&/g')"
-  sed -i "s|Entre na nossa comunidade|$esc|g" "$dest/index.html"
+  sed -i -e "s|Canais de Atendimento|$esc|g" -e "s|Canais de atendimento|$esc|g" "$dest/index.html"
 fi
 
 url="$(git remote get-url origin 2>/dev/null || true)"

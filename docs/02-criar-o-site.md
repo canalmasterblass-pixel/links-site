@@ -14,8 +14,8 @@ Tudo está em um único arquivo, `index.html`.
 
 | O que mudar | Onde |
 |---|---|
-| Link do WhatsApp | `href="https://chat.whatsapp.com/SEU_CODIGO"` |
-| Link do Telegram | `href="https://t.me/SEU_CANAL"` |
+| Link do WhatsApp | `href="https://wa.me/SEU_NUMERO?text=..."` |
+| Link do Telegram | `href="https://t.me/SEU_CANAL_OU_BOT"` |
 | Título e texto | `<title>`, `<h1>` e `<p class="sub">` |
 | Cores | variáveis no bloco `:root { ... }` |
 | Cores das marcas | `--wa` (WhatsApp) e `--tg` (Telegram) |
@@ -26,7 +26,8 @@ Tudo está em um único arquivo, `index.html`.
 |---|---|
 | WhatsApp (grupo) | `https://chat.whatsapp.com/CODIGO_DO_CONVITE` |
 | WhatsApp (conversa direta) | `https://wa.me/5595999999999` (DDI + DDD + número, só dígitos) |
-| Telegram (canal ou grupo) | `https://t.me/nome_do_canal` |
+| WhatsApp (conversa direta com mensagem pronta) | `https://wa.me/5595999999999?text=Ol%C3%A1%2C%20tudo%20bem%3F` (texto codificado para URL) |
+| Telegram (canal, grupo ou bot) | `https://t.me/nome_de_usuario` |
 
 ## Testar localmente
 

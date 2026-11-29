@@ -8,6 +8,7 @@
    ./scripts/new-site.sh minha-comunidade "Entre na minha comunidade"
    ```
    O `slug` usa só letras minúsculas, números e hífens.
+   O título informado substitui o texto "Canais de atendimento" no `<title>`, no `og:title`, no `<h1>` e no `aria-label`.
 3. Troque os links reais:
    ```bash
    nano sites/minha-comunidade/index.html
